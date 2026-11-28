@@ -1,0 +1,16 @@
+# Virtual environment - never commit
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and local config
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# OS noise
+.DS_Store
+Thumbs.db
