@@ -3,7 +3,7 @@
 **Assignment 3 — Business Intelligence & Data Mining (BIDM), Section 5**
 
 An interactive executive dashboard built with **Streamlit** and **Plotly** over the
-real **Sample Superstore** retail dataset (9,994 order lines, 2017–2020).
+real **Sample Superstore** retail dataset (9,994 order lines, 2015–2018).
 Filter the data cube live, watch KPIs and charts update instantly, read the
 auto-generated insight, and export the filtered rows to CSV.
 
