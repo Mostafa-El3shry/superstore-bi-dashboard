@@ -7,7 +7,8 @@ real **Sample Superstore** retail dataset (9,994 order lines, 2017–2020).
 Filter the data cube live, watch KPIs and charts update instantly, read the
 auto-generated insight, and export the filtered rows to CSV.
 
-🔗 **Live app:** <PASTE STREAMLIT CLOUD URL HERE>
+🔗 **Live app (Streamlit Cloud):** <PASTE STREAMLIT CLOUD URL HERE>
+🔗 **Live interactive report (GitHub Pages):** https://mostafa-el3shry.github.io/superstore-bi-dashboard/
 
 ## ✨ Features
 
@@ -57,6 +58,7 @@ streamlit run app.py
 ## 📸 Screenshots
 
 ![Desktop view](screenshots/desktop.png)
+
 ![Mobile view](screenshots/mobile.png)
 
 ## 💡 Business recommendations
